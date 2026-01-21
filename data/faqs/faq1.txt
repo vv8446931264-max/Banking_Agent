@@ -1,0 +1,37 @@
+=== HOME LOAN FAQ ===
+
+Q: How do I apply for a home loan?
+A: You can apply for a home loan through our website, mobile app, or by visiting your nearest branch. Online applications typically get processed within 24-48 hours.
+
+Q: What documents are required for a home loan?
+A: Required documents include:
+- Identity Proof: Aadhaar Card, PAN Card, Passport, or Voter ID
+- Address Proof: Utility bills, Aadhaar, or Passport
+- Income Proof: Last 3 months salary slips, Form 16, or ITR for self-employed
+- Bank Statements: Last 6 months
+- Property Documents: Sale agreement, property tax receipts, approved building plan
+
+Q: What is the minimum down payment for a home loan?
+A: The minimum down payment is 20% of the property value. For loans above ₹75 lakhs, 25% down payment is required.
+
+Q: What are the current home loan interest rates?
+A: Our current home loan interest rates are:
+- Salaried individuals: 8.50% - 9.25% per annum
+- Self-employed: 8.75% - 9.50% per annum
+- Women borrowers get 0.05% concession
+
+Q: What is the maximum home loan tenure?
+A: Maximum tenure is 30 years or until the borrower reaches 70 years of age, whichever is earlier.
+
+Q: What is the home loan eligibility criteria?
+A: Eligibility criteria include:
+- Age: 21-65 years
+- Minimum income: ₹25,000/month for salaried, ₹3 lakhs/year for self-employed
+- Employment: Minimum 2 years work experience
+- Credit Score: 700 or above preferred
+
+Q: Are there any processing fees?
+A: Processing fee is 0.5% of the loan amount (minimum ₹5,000, maximum ₹25,000). This is non-refundable.
+
+Q: Can I prepay my home loan?
+A: Yes, prepayment is allowed without any charges for floating rate loans. For fixed rate loans, 2% prepayment charges apply.

@@ -1,0 +1,176 @@
+PERSONAL BANKING - FREQUENTLY ASKED QUESTIONS
+
+=== ACCOUNT OPENING ===
+
+Q: What documents are required to open a savings account?
+A: To open a savings account, you need the following documents:
+1. Identity Proof (any one): Aadhaar Card, PAN Card, Passport, Voter ID, Driving License
+2. Address Proof (any one): Aadhaar Card, Passport, Utility Bills (electricity/water/gas not older than 3 months), Rental Agreement
+3. PAN Card (mandatory for all accounts)
+4. Recent passport-size photographs (2 copies)
+5. Initial deposit amount (varies by account type, typically ₹1,000 to ₹10,000)
+
+Q: Can I open an account online?
+A: Yes, we offer instant digital account opening through our mobile app or website. You can complete the entire process using your Aadhaar card for e-KYC verification. Video KYC is also available where a bank representative will verify your documents via video call.
+
+Q: What is the minimum balance requirement?
+A: Minimum balance requirements vary by account type:
+- Basic Savings Account: Zero balance
+- Regular Savings Account (Urban): ₹10,000
+- Regular Savings Account (Semi-Urban): ₹5,000
+- Regular Savings Account (Rural): ₹2,000
+- Senior Citizen Account: ₹5,000
+- Salary Account: Zero balance (as long as salary is credited)
+
+Q: What are the charges for not maintaining minimum balance?
+A: If you fail to maintain the minimum average monthly balance:
+- Urban branches: ₹500 + GST per month
+- Semi-urban branches: ₹300 + GST per month
+- Rural branches: ₹200 + GST per month
+These charges are automatically debited from your account.
+
+=== ACCOUNT OPERATIONS ===
+
+Q: How can I check my account balance?
+A: You can check your account balance through multiple channels:
+1. Internet Banking - Login to our website 24/7
+2. Mobile Banking App - Download from App Store/Play Store
+3. SMS Banking - Send "BAL <account number>" to 9289289999
+4. Missed Call - Give a missed call to 1800-XXX-XXXX from registered mobile
+5. ATM - Visit any bank ATM
+6. WhatsApp Banking - Save our number and send "Hi"
+7. Branch Visit - Visit your home branch
+8. Phone Banking - Call our customer care 1800-XXX-YYYY
+
+Q: What is the limit for cash withdrawal from ATM?
+A: ATM withdrawal limits:
+- Daily cash withdrawal limit: ₹40,000 per day
+- Per transaction limit: ₹10,000
+- Free ATM transactions: 5 transactions per month at own ATMs, 3 at other bank ATMs
+- Charges for exceeding free limit: ₹20 + GST per transaction
+
+Q: How do I update my mobile number registered with the bank?
+A: To update your registered mobile number:
+Method 1 (At Branch): Visit your home branch with account passbook and ID proof, fill the mobile number update form
+Method 2 (Internet Banking): Login to internet banking > Profile > Update Mobile Number > Verify with OTP sent to existing number
+Method 3 (Through Customer Care): Call customer care, verify your identity, request mobile number update
+Note: For security reasons, some banks require branch visit for mobile number changes.
+
+=== FUND TRANSFERS ===
+
+Q: What are the different ways to transfer money?
+A: Available fund transfer options:
+1. IMPS (Immediate Payment Service) - Instant transfer, 24x7, charges: ₹5 for up to ₹10,000, ₹15 for above
+2. NEFT (National Electronic Funds Transfer) - Hourly batches, charges: ₹2.50 for up to ₹10,000, ₹5 for above
+3. RTGS (Real Time Gross Settlement) - Minimum ₹2 lakhs, charges: ₹25 for ₹2-5 lakhs, ₹50 for above
+4. UPI - Instant, free, limit: ₹1 lakh per transaction
+5. Cheque - Traditional method, clearing time 1-3 days
+6. Demand Draft - For secure transfers, charges apply based on amount
+
+Q: What is the daily limit for online fund transfers?
+A: Daily transaction limits (can be customized in internet banking):
+- IMPS: ₹2,00,000 per day
+- NEFT: ₹10,00,000 per day
+- RTGS: ₹25,00,000 per day
+- UPI: ₹1,00,000 per transaction, unlimited transactions
+- Beneficiary Transfer: Up to ₹25,00,000 per day for registered beneficiaries
+
+Q: How long does it take for funds to be credited?
+A: Transfer timelines:
+- IMPS: Instant (within seconds)
+- UPI: Instant (within seconds)
+- NEFT: 2-3 hours (processed in batches)
+- RTGS: 30 minutes (during banking hours 9 AM - 4:30 PM)
+- Cheque: 1-3 working days
+- Inter-branch transfer: Same day if done before 2 PM
+
+=== DEBIT CARDS ===
+
+Q: What types of debit cards do you offer?
+A: We offer the following debit card variants:
+1. Classic Debit Card - Annual fee: ₹150, Daily limit: ₹50,000
+2. Silver Debit Card - Annual fee: ₹300, Daily limit: ₹1,00,000, Lounge access: 2/year
+3. Gold Debit Card - Annual fee: ₹750, Daily limit: ₹2,00,000, Lounge access: 4/year
+4. Platinum Debit Card - Annual fee: ₹1,500, Daily limit: ₹5,00,000, Lounge access: 8/year
+5. Contactless Debit Card - NFC enabled for tap & pay
+
+Q: How do I block my lost/stolen debit card?
+A: Immediately block your card through:
+1. Mobile App: Login > Cards > Select Card > Block Card
+2. Internet Banking: Login > Cards > Block Card
+3. SMS: Send "BLOCK <last 4 digits of card>" to 9289289999
+4. Customer Care: Call 1800-XXX-XXXX (available 24x7)
+5. Visit nearest branch
+After blocking, you can request a new card which will be delivered in 5-7 working days.
+
+Q: What should I do if my ATM card is swallowed by the machine?
+A: If your card is captured by ATM:
+1. Do not leave the ATM location immediately
+2. Call customer care immediately from the phone number displayed on ATM
+3. Note down the ATM location code (displayed on screen)
+4. File a complaint with transaction reference number
+5. Your card will be retrieved within 7 working days
+6. If urgent, visit branch next day with ID proof for a new card
+
+=== CHEQUE BOOKS ===
+
+Q: How do I request a new cheque book?
+A: Request cheque book through:
+1. Mobile App: Banking > Services > Cheque Book Request
+2. Internet Banking: Services > Cheque Book Request
+3. SMS: Send "CHQBK <account number>" to 9289289999
+4. ATM: Select 'Services' > Request Cheque Book
+5. Branch Visit: Submit cheque book requisition slip
+6. Phone Banking: Call customer care
+New cheque book (25 leaves) will be delivered to your registered address in 5-7 days.
+
+Q: How long is a cheque valid?
+A: Cheque validity period:
+- Regular Cheque: Valid for 3 months from the date of issue
+- Post-dated Cheque: Can be dated up to 3 months in future, valid for 3 months from that date
+- Stale Cheque: A cheque presented after 3 months is called stale and will be returned
+- To revalidate: Issue a fresh cheque with current date
+
+=== INTEREST RATES ===
+
+Q: What interest rates do you offer on savings accounts?
+A: Current savings account interest rates (subject to change):
+- Balance up to ₹1 lakh: 3.00% per annum
+- Balance ₹1 lakh to ₹10 lakhs: 3.50% per annum
+- Balance above ₹10 lakhs: 4.00% per annum
+- Senior Citizens: Additional 0.50% on all slabs
+- Women's Savings Account: Additional 0.25% on all slabs
+Interest is calculated daily and credited quarterly (March, June, September, December).
+
+=== ACCOUNT CLOSURE ===
+
+Q: How do I close my savings account?
+A: To close your savings account:
+1. Visit your home branch with account closure form (available at branch or download from website)
+2. Carry original passbook, unused cheque leaves, and debit card
+3. Submit ID proof copy
+4. Clear all pending dues (credit card, loan EMIs, etc.)
+5. Provide alternate account details for balance transfer
+6. Account will be closed within 7-14 working days
+7. Closure certificate will be provided
+Note: Some banks charge account closure fee of ₹500 if account is closed within 1 year of opening.
+
+=== NOMINATION ===
+
+Q: Why should I add a nominee to my account?
+A: Adding nominee benefits:
+- Ensures smooth transfer of funds to your chosen person after your demise
+- Prevents legal complications for your family
+- Faster claim settlement (nominee can claim within 15 days with death certificate)
+- You can add up to 2 nominees with percentage share
+- Nomination can be changed anytime by submitting form at branch
+- Minor can also be nominee (with guardian details)
+
+Q: Can I change my nominee?
+A: Yes, you can change nominee anytime by:
+1. Visit your branch with nomination change form (Form DA-1)
+2. Submit ID proof and account passbook
+3. Provide new nominee's name, address, relationship, and share percentage
+4. Nominee's signature is not required for adding/changing
+5. Changes will be effective immediately
+Previous nomination will be automatically cancelled once new form is processed.

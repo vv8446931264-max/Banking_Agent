@@ -1,0 +1,51 @@
+=== CREDIT CARD FAQ ===
+
+Q: What types of credit cards do you offer?
+A: We offer various credit cards:
+- Basic Card: No annual fee, entry-level rewards
+- Gold Card: ₹500 annual fee, 2X reward points
+- Platinum Card: ₹2,000 annual fee, lounge access, 3X rewards
+- Signature Card: ₹5,000 annual fee, premium benefits, travel insurance
+- Business Card: For business expenses, GST benefits
+
+Q: How do I apply for a credit card?
+A: Apply through:
+- Online: Visit our website and fill the application
+- Mobile App: Apply in 5 minutes with instant approval
+- Branch: Visit any branch with required documents
+- Phone: Call 1800-XXX-XXXX for tele-application
+
+Q: What is the credit card eligibility?
+A: Eligibility:
+- Age: 21-60 years
+- Minimum income: ₹25,000/month for salaried
+- Good credit history
+- Existing bank customers get preferential approval
+
+Q: What documents are needed for credit card?
+A: Documents required:
+- PAN Card
+- Aadhaar Card
+- Latest salary slip
+- Bank statement (if not our customer)
+
+Q: What is the credit limit?
+A: Credit limit depends on your income and credit score. It typically ranges from ₹25,000 to ₹10,00,000. Higher limits for premium cards.
+
+Q: How are reward points calculated?
+A: Earn 1 reward point for every ₹100 spent. Premium cards earn 2-5X points on select categories. Points can be redeemed for cashback, vouchers, or travel.
+
+Q: What is the billing cycle?
+A: Billing cycle is typically 30 days. Statement is generated on your billing date. Payment is due within 20 days of statement date.
+
+Q: What are the interest charges?
+A: Interest rate is 3.5% per month (42% per annum) on outstanding balance after due date. No interest if full amount is paid by due date.
+
+Q: How do I report a lost or stolen card?
+A: Immediately call our 24/7 helpline 1800-XXX-XXXX or block via mobile app. Zero liability on fraudulent transactions if reported within 24 hours.
+
+Q: What is the EMI conversion facility?
+A: Convert purchases above ₹2,500 to EMI at 12-14% interest. Tenure options: 3, 6, 9, 12, 18, or 24 months.
+
+Q: How do I increase my credit limit?
+A: Request credit limit increase through app or net banking after 6 months of card usage. Approval based on payment history and income.

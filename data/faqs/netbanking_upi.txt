@@ -1,0 +1,74 @@
+=== NET BANKING & UPI FAQ ===
+
+--- NET BANKING ---
+
+Q: How do I register for net banking?
+A: Register for net banking:
+1. Visit www.ourbank.com and click "New User Registration"
+2. Enter your account number and registered mobile number
+3. Verify with OTP
+4. Create your User ID and Password
+5. Set transaction password
+
+Q: I forgot my net banking password. How do I reset it?
+A: Reset password:
+- Online: Click "Forgot Password" on login page, verify with OTP and debit card details
+- ATM: Use "Generate Net Banking Password" option
+- Branch: Submit password reset request with ID proof
+
+Q: What can I do through net banking?
+A: Net banking services include:
+- View account balance and statements
+- Fund transfers (NEFT, RTGS, IMPS)
+- Bill payments
+- Recharge mobile/DTH
+- Fixed deposit opening
+- Loan account management
+- Debit card management
+- Cheque book request
+- Stop cheque request
+- Investment services
+
+Q: Is net banking safe?
+A: Yes, we use multiple security layers:
+- 256-bit SSL encryption
+- Two-factor authentication (password + OTP)
+- Session timeout after 5 minutes of inactivity
+- Virtual keyboard for password entry
+- Transaction alerts via SMS and email
+
+--- UPI (Unified Payments Interface) ---
+
+Q: What is UPI?
+A: UPI is instant real-time payment system that allows money transfer between bank accounts using mobile phones. It works 24/7, including holidays.
+
+Q: How do I create a UPI ID?
+A: Create UPI ID through our mobile app:
+1. Download "OurBank" app
+2. Select "Activate UPI"
+3. Link your bank account
+4. Create your UPI ID (e.g., yourname@ourbank)
+5. Set 4/6 digit UPI PIN
+
+Q: What is the UPI transaction limit?
+A: UPI limits:
+- Per transaction: ₹1,00,000
+- Daily limit: ₹1,00,000
+- For specific merchants (like IPO, insurance): Up to ₹2,00,000
+
+Q: How do I reset my UPI PIN?
+A: Reset UPI PIN through the app:
+1. Go to UPI section
+2. Select "Forgot UPI PIN"
+3. Enter last 6 digits of debit card and expiry
+4. Verify OTP
+5. Set new UPI PIN
+
+Q: What should I do if I send money to wrong UPI ID?
+A: Contact our helpline immediately at 1800-XXX-XXXX. You can also raise a dispute through the app. Resolution typically takes 3-5 working days.
+
+Q: Are UPI transactions charged?
+A: No, UPI transactions are completely free for customers. No charges for sending or receiving money.
+
+Q: What is UPI AutoPay?
+A: UPI AutoPay allows recurring payments like subscriptions, SIPs, and bills. You authorize once and payments happen automatically. You can set limits and cancel anytime.

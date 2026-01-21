@@ -1,0 +1,68 @@
+=== COMPLAINTS & GRIEVANCES ===
+
+Q: How do I file a complaint?
+A: You can file a complaint through multiple channels:
+1. Online: Login to net banking > Customer Service > Register Complaint
+2. Mobile App: Go to Help > Raise Complaint
+3. Email: complaints@ourbank.com
+4. Phone: Call 1800-XXX-XXXX (24/7)
+5. Branch: Visit any branch and meet the Branch Manager
+6. Written: Send letter to our Nodal Officer
+
+Q: What is the complaint resolution timeline?
+A: Resolution timelines:
+- Simple queries: 24-48 hours
+- Transaction disputes: 7 working days
+- Complex issues: 15 working days
+- RBI mandated matters: 30 days
+
+Q: How do I track my complaint status?
+A: Track complaint:
+- Note down your complaint reference number
+- Login to net banking/app and check under "My Complaints"
+- Call customer care with reference number
+- Email with subject line "Complaint Status: [Reference Number]"
+
+Q: What if my complaint is not resolved?
+A: If not satisfied with resolution:
+1. First Level: Contact Branch Manager
+2. Second Level: Write to Regional Grievance Officer
+3. Third Level: Escalate to Principal Nodal Officer (PNO)
+4. Final Level: Approach Banking Ombudsman (RBI)
+
+Q: How do I contact the Banking Ombudsman?
+A: If your complaint is not resolved within 30 days, you can approach:
+- RBI Banking Ombudsman
+- Website: cms.rbi.org.in
+- Email: crpc@rbi.org.in
+- This service is free of cost
+
+Q: How do I report unauthorized transactions?
+A: Immediately report unauthorized transactions:
+1. Call 1800-XXX-XXXX (24/7 helpline)
+2. Block your card via mobile app
+3. Visit nearest branch with ID proof
+4. File written complaint within 3 days
+5. Zero liability if reported within 24 hours
+
+Q: What is the refund policy for failed transactions?
+A: Refund timelines for failed transactions:
+- ATM failed transactions: Auto-reversal within 5 working days
+- UPI/IMPS failures: Instant to 24 hours
+- NEFT/RTGS failures: Same day or next working day
+- POS declined but debited: 5-7 working days
+
+Q: How do I update my contact details?
+A: Update contact details:
+- Net Banking: Profile Settings > Update Mobile/Email
+- Branch: Submit request with ID proof
+- Mobile number change requires branch visit or video KYC
+- Email can be updated online
+
+Q: What is the process for deceased account holder?
+A: For deceased account holder:
+1. Submit death certificate
+2. Provide legal heir certificate or succession certificate
+3. Submit KYC of claimant
+4. Nomination registered: Faster processing
+5. No nomination: Legal process required
