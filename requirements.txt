@@ -1,0 +1,8 @@
+# backend
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+
+# frontend
+streamlit
